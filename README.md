@@ -1,2 +1,2 @@
 # Rock-Paper-Scissor
-Rock Paper Scissor game using html, css and javascript
+Rock Paper Scissor game | HTML, CSS and JavaScript
